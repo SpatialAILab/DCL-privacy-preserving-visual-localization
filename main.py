@@ -42,6 +42,7 @@ def parseArgument():
     parser.add_argument('-d', '--dataset', type=arg_as_list,
                     help='Colmap dataset to run localization test. [gerrard_hall, graham_hall, person_hall, south_building]',
                     default=variable.SEVEN_DATASET) ## INTERNET_DATASET = ["Aachen","chess", "KingsCollege"] variable.SEVEN_DATASET
+    ## this code works for only localization !!. do not set True for recover, invsfm, ..., etc. ##
     parser.add_argument('-e','--estimate', type = str2bool, default = True, help = 'estimate camera pose')
     parser.add_argument('-r','--recover', type = str2bool, default = False, help = 'recover images')
     parser.add_argument('-t','--test', type = str2bool, default = False, help = 'check the line, index consistency')
