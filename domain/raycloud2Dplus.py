@@ -199,8 +199,8 @@ class RayCloud2Dplus(Master):
             # ... 기존 Degenerate 처리 로직 (Dummy pose 저장 등) ...
 
             dummy_pose = types.SimpleNamespace(
-                q=np.array([1.0, 0.0, 0.0, 0.0]), 
-                t=np.array([0.0, 0.0, 0.0])
+                q=np.array([0.0, 1.0, 0.0, 0.0]), 
+                t=np.array([1.0e4, 1.0e4, 1.0e4])
             )
             dummy_res = [dummy_pose]
             
